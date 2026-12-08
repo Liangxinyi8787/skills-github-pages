@@ -1,3 +1,3 @@
-# Welcome to my GitHub Pages site!
+# Hello, welcome to my page!
 
-This is my personal website hosted on GitHub.
+Enjoy!!
